@@ -1,6 +1,0 @@
-{
-  "name": "hoyo-discord-bot",
-  "dependencies": {
-    "discord-interactions": "^3.4.0"
-  }
-}

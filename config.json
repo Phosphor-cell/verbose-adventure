@@ -1,0 +1,25 @@
+{
+  "games": {
+    "genshin": {
+      "enabled": true,
+      "name": "Genshin Impact",
+      "color": 16766720,
+      "keywords": ["wish", "gacha"],
+      "api": "https://sg-hk4e-api.hoyoverse.com/common/hk4e_global/announcement/api/getAnnList?game=hk4e&game_biz=hk4e_global&lang=en-us&bundle_id=hk4e_global&platform=pc&region=os_usa&level=8&channel_id=1"
+    },
+    "hsr": {
+      "enabled": true,
+      "name": "Honkai: Star Rail",
+      "color": 11097079,
+      "keywords": ["warp", "signal"],
+      "api": "https://sg-public-api.hoyoverse.com/event/hkrpg_cn/announcement/api/getAnnList?game=hkrpg&game_biz=hkrpg_global&lang=en-us&bundle_id=hkrpg_global&platform=pc&region=prod_official_usa&level=70&channel_id=1"
+    },
+    "zzz": {
+      "enabled": true,
+      "name": "Zenless Zone Zero",
+      "color": 49151,
+      "keywords": ["signal", "gacha"],
+      "api": "https://sg-public-api.hoyoverse.com/event/nap_cn/announcement/api/getAnnList?game=nap&game_biz=nap_global&lang=en-us&bundle_id=nap_global&platform=pc&region=prod_gf_us&level=60&channel_id=1"
+    }
+  }
+}
